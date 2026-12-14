@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<!--
+Ryan Barber
+CSD440
+Module 10.2 Assignment
+12/13/2026
+Purpose: Collects user information for JSON conversion.
+-->
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Information Form</title>
+    <link rel="stylesheet" href="RyanStyle.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>User Information Form</h1>
+
+    <p>Enter your information below to convert it into JSON format.</p>
+
+    <form action="RyanJSON.php" method="POST" novalidate>
+
+        <div class="form-grid">
+
+            <div>
+                <label for="firstName">First Name</label>
+                <input type="text" id="firstName" name="firstName" required>
+            </div>
+
+            <div>
+                <label for="lastName">Last Name</label>
+                <input type="text" id="lastName" name="lastName" required>
+            </div>
+
+            <div>
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+
+            <div>
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" required>
+            </div>
+
+            <div>
+                <label for="age">Age</label>
+                <input type="number" id="age" name="age" required>
+            </div>
+
+            <div>
+                <label for="city">City</label>
+                <input type="text" id="city" name="city" required>
+            </div>
+
+            <div>
+                <label for="state">State</label>
+                <input type="text" id="state" name="state" required>
+            </div>
+
+            <div>
+                <label for="occupation">Occupation</label>
+                <input type="text" id="occupation" name="occupation" required>
+            </div>
+
+        </div>
+
+        <button type="submit">Convert to JSON</button>
+
+    </form>
+
+</div>
+
+</body>
+</html>
